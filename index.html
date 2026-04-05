@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#14291e">
+<meta name="description" content="Fertilizante Santa Izabel — Adubo orgânico de cama de aviário de alta performance. 100% orgânico, com laudo comprovado. Edinaldo Freire & Jailson Melo.">
+<title>Fertilizante Santa Izabel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Fraunces:opsz,wght,WONK@9..144,400;9..144,600;9..144,700;9..144,800;9..144,900&display=swap" rel="stylesheet">
+<style>
+/* ============================================
+   FERTILIZANTE SANTA IZABEL — MOBILE FIRST
+   Design: Luxo Orgânico com Textura
+   Paleta: Verde profundo, Ouro, Creme, Terra
+   ============================================ */
+
+:root {
+  --bg: #f7f4ef;
+  --bg-alt: #eee9df;
+  --surface: #ffffff;
+  --green-900: #14291e;
+  --green-800: #1c3a28;
+  --green-700: #245234;
+  --green-600: #2d6a45;
+  --green-500: #3a8a5c;
+  --green-400: #5cb87a;
+  --green-300: #8ed4a2;
+  --green-200: #c2eacc;
+  --green-100: #e8f5e9;
+  --gold-600: #7a5a12;
+  --gold-500: #a67c1a;
+  --gold-400: #c9a84c;
+  --gold-300: #dfc77a;
+  --gold-200: #f0e4b8;
+  --earth-700: #3e2723;
+  --earth-500: #6d4c41;
+  --earth-300: #a1887f;
+  --text: #1a2e22;
+  --text-secondary: #4a5c50;
+  --text-muted: #7a8a80;
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-xl: 40px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* === NAV === */
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  padding: 1rem 1.25rem;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  background: rgba(20, 41, 30, 0.6);
+  backdrop-filter: blur(16px) saturate(1.4);
+  -webkit-backdrop-filter: blur(16px) saturate(1.4);
+}
+.nav.scrolled {
+  background: rgba(20, 41, 30, 0.95);
+  padding: 0.7rem 1.25rem;
+  box-shadow: 0 1px 30px rgba(0,0,0,0.15);
+}
+.nav-inner {
+  max-width: 1200px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.nav-brand {
+  display: flex; align-items: center; gap: 0.6rem; text-decoration: none;
+}
+.nav-logo {
+  width: 44px; height: 44px; border-radius: 12px; object-fit: cover;
+}
+.nav-name {
+  font-family: 'Fraunces', serif; font-weight: 700; font-size: 1.1rem;
+  color: white; line-height: 1.1;
+}
+.nav-name small {
+  display: block; font-family: 'Outfit', sans-serif; font-weight: 400;
+  font-size: 0.6rem; letter-spacing: 2px; text-transform: uppercase; opacity: 0.6;
+}
+.nav-cta {
+  background: var(--gold-400); color: var(--green-900);
+  padding: 0.55rem 1.2rem; border-radius: 50px;
+  font-size: 0.75rem; font-weight: 700; text-decoration: none;
+  letter-spacing: 0.5px; transition: transform 0.2s, background 0.2s;
+}
+.nav-cta:hover { background: var(--gold-300); }
+.nav-cta:active { transform: scale(0.95); }
+
+/* === HERO === */
+.hero {
+  min-height: 100svh; position: relative;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 0 1.25rem 2.5rem; overflow: hidden;
+}
+.hero-bg {
+  position: absolute; inset: 0;
+  background-image: url('https://d2xsxph8kpxj0f.cloudfront.net/310419663028866876/AKTP36hDLtj68RJbioNRh5/hero-background-LBYM3Nxsi9E3ygfdWmbkMt.webp');
+  background-size: cover; background-position: center;
+}
+.hero-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(20,41,30,0.95) 0%, rgba(20,41,30,0.7) 40%, rgba(20,41,30,0.4) 100%);
+}
+.hero-pattern {
+  position: absolute; inset: 0; opacity: 0.04;
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M40 10 C40 10 35 30 40 45 C45 30 40 10 40 10z M25 30 C25 30 20 50 30 55 C30 45 25 30 25 30z M55 30 C55 30 60 50 50 55 C50 45 55 30 55 30z' fill='%23fff' fill-opacity='1'/%3E%3C/svg%3E");
+  background-size: 80px;
+}
+.hero-glow {
+  position: absolute; bottom: -20%; left: -30%; width: 160%; height: 60%;
+  background: radial-gradient(ellipse, rgba(76,175,80,0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+.hero-content {
+  position: relative; z-index: 2; max-width: 1200px; margin: 0 auto; width: 100%;
+}
+.hero-chip {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12);
+  color: var(--gold-300); padding: 0.4rem 0.9rem; border-radius: 50px;
+  font-size: 0.7rem; font-weight: 600; letter-spacing: 1.5px;
+  text-transform: uppercase; margin-bottom: 1.2rem;
+  animation: slideUp 0.8s ease-out;
+}
+.hero h1 {
+  font-family: 'Fraunces', serif; font-size: clamp(2.8rem, 10vw, 5.5rem);
+  font-weight: 900; color: white; line-height: 0.95; letter-spacing: -1px;
+  margin-bottom: 0.3rem; animation: slideUp 0.8s ease-out 0.1s both;
+}
+.hero h1 em {
+  font-style: italic; color: var(--gold-400); display: block;
+}
+.hero-sub {
+  font-size: 1.05rem; color: rgba(255,255,255,0.55); font-weight: 300;
+  line-height: 1.5; max-width: 380px; margin: 1rem 0 1.5rem;
+  animation: slideUp 0.8s ease-out 0.2s both;
+}
+.hero-stats {
+  display: flex; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 2rem;
+  animation: slideUp 0.8s ease-out 0.3s both;
+}
+.hero-stat .val {
+  font-family: 'Fraunces', serif; font-size: 1.8rem; font-weight: 800;
+  color: var(--gold-400); line-height: 1;
+}
+.hero-stat .lbl {
+  font-size: 0.65rem; color: rgba(255,255,255,0.4); text-transform: uppercase;
+  letter-spacing: 1.5px; font-weight: 500; margin-top: 0.2rem;
+}
+.hero-actions {
+  display: flex; gap: 0.8rem; flex-wrap: wrap;
+  animation: slideUp 0.8s ease-out 0.4s both;
+}
+.btn-primary {
+  background: var(--gold-400); color: var(--green-900);
+  padding: 0.9rem 1.8rem; border-radius: 50px; font-size: 0.85rem;
+  font-weight: 700; text-decoration: none; display: inline-flex;
+  align-items: center; gap: 0.5rem; transition: all 0.2s;
+  border: none; cursor: pointer;
+}
+.btn-primary:hover { background: var(--gold-300); }
+.btn-primary:active { transform: scale(0.96); }
+.btn-outline {
+  background: transparent; color: rgba(255,255,255,0.7);
+  padding: 0.9rem 1.8rem; border-radius: 50px; font-size: 0.85rem;
+  font-weight: 500; text-decoration: none; display: inline-flex;
+  align-items: center; gap: 0.5rem; border: 1px solid rgba(255,255,255,0.2);
+  transition: all 0.2s;
+}
+.btn-outline:hover { background: rgba(255,255,255,0.05); }
+.hero-scroll {
+  position: absolute; bottom: 1.5rem; left: 50%; transform: translateX(-50%);
+  width: 24px; height: 40px; border: 2px solid rgba(255,255,255,0.2);
+  border-radius: 12px; display: none;
+}
+.hero-scroll::after {
+  content: ''; width: 3px; height: 8px; background: var(--gold-400);
+  border-radius: 2px; position: absolute; top: 6px; left: 50%;
+  transform: translateX(-50%); animation: scrollBounce 2s infinite;
+}
+
+/* === SECTION SHARED === */
+.section {
+  padding: 4rem 1.25rem; max-width: 1200px; margin: 0 auto;
+}
+.section-label {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 2.5px;
+  text-transform: uppercase; color: var(--green-500); margin-bottom: 0.8rem;
+}
+.section-label::before {
+  content: ''; width: 20px; height: 2px; background: var(--green-500); border-radius: 1px;
+}
+.section-title {
+  font-family: 'Fraunces', serif; font-size: clamp(1.8rem, 6vw, 3rem);
+  font-weight: 800; color: var(--green-900); line-height: 1.1;
+  letter-spacing: -0.5px; margin-bottom: 0.8rem;
+}
+.section-desc {
+  font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6; max-width: 520px;
+}
+
+/* === FOUNDERS === */
+.founders-section {
+  padding: 4rem 1.25rem; max-width: 1200px; margin: 0 auto;
+}
+.founders-header {
+  text-align: center; margin-bottom: 2.5rem;
+}
+.founders-grid {
+  display: grid; grid-template-columns: 1fr; gap: 1.5rem; margin-bottom: 2rem;
+}
+.founder-card {
+  background: var(--green-900); border-radius: var(--radius-lg); overflow: hidden;
+}
+.founder-img {
+  width: 100%; aspect-ratio: 1/1; object-fit: cover; object-position: center top; display: block;
+}
+.founder-body {
+  padding: 1.5rem; position: relative;
+}
+.founder-body::before {
+  content: '\201C'; font-family: 'Fraunces', serif; font-size: 4rem;
+  color: var(--gold-400); opacity: 0.2; position: absolute;
+  top: 0.5rem; right: 1.5rem; line-height: 1;
+}
+.founder-name {
+  font-family: 'Fraunces', serif; font-size: 1.3rem; font-weight: 800;
+  color: white; margin-bottom: 0.2rem;
+}
+.founder-role {
+  font-size: 0.7rem; font-weight: 600; color: var(--gold-400);
+  letter-spacing: 2px; text-transform: uppercase; margin-bottom: 1rem;
+}
+.founder-desc {
+  font-size: 0.9rem; color: rgba(255,255,255,0.7); line-height: 1.7; margin-bottom: 1rem;
+}
+.founder-quote {
+  font-family: 'Fraunces', serif; font-size: 1rem; font-style: italic;
+  color: var(--gold-300); font-weight: 600; padding-left: 1rem;
+  border-left: 3px solid var(--gold-400);
+}
+
+/* Partnership card */
+.partnership-card {
+  background: linear-gradient(135deg, var(--green-900), var(--green-800));
+  border-radius: var(--radius-lg); padding: 2rem 1.5rem; text-align: center;
+}
+.partnership-badge {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  background: rgba(76,175,80,0.15); border: 1px solid rgba(76,175,80,0.25);
+  color: var(--green-300); padding: 0.4rem 0.9rem; border-radius: 8px;
+  font-size: 0.7rem; font-weight: 600; letter-spacing: 0.5px; margin-bottom: 1.2rem;
+}
+.partnership-card h3 {
+  font-family: 'Fraunces', serif; font-size: 1.5rem; font-weight: 800;
+  color: white; margin-bottom: 0.8rem;
+}
+.partnership-card p {
+  font-size: 0.9rem; color: rgba(255,255,255,0.7); line-height: 1.7;
+  max-width: 600px; margin: 0 auto 1.5rem;
+}
+.partnership-stats {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem;
+}
+.partnership-stat .val {
+  font-family: 'Fraunces', serif; font-size: 1.5rem; font-weight: 800;
+  color: var(--gold-400); line-height: 1;
+}
+.partnership-stat .lbl {
+  font-size: 0.6rem; color: rgba(255,255,255,0.5); text-transform: uppercase;
+  letter-spacing: 1.5px; font-weight: 500; margin-top: 0.2rem;
+}
+
+/* === NPK === */
+.npk-section { background: var(--bg-alt); padding: 4rem 0; }
+.npk-inner { padding: 0 1.25rem; max-width: 1200px; margin: 0 auto; }
+.npk-grid {
+  display: grid; grid-template-columns: 1fr; gap: 1rem; margin-top: 2rem;
+}
+.npk-card {
+  background: var(--surface); border-radius: var(--radius-md); padding: 1.8rem;
+  display: flex; align-items: center; gap: 1.2rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04); position: relative; overflow: hidden;
+}
+.npk-card::after {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px;
+  background: linear-gradient(180deg, var(--green-500), var(--gold-400));
+  border-radius: 0 2px 2px 0;
+}
+.npk-value-wrap { min-width: 80px; text-align: center; }
+.npk-big {
+  font-family: 'Fraunces', serif; font-size: 2.2rem; font-weight: 800;
+  color: var(--green-700); line-height: 1;
+}
+.npk-pct { font-size: 0.85rem; font-weight: 400; color: var(--text-muted); }
+.npk-info h3 { font-size: 1rem; font-weight: 700; color: var(--text); margin-bottom: 0.2rem; }
+.npk-info .formula { font-size: 0.75rem; color: var(--text-muted); font-weight: 500; }
+
+/* === MICRO === */
+.micro-scroll {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.8rem; margin-top: 2rem;
+}
+.micro-pill {
+  background: var(--surface); border-radius: var(--radius-sm);
+  padding: 1.2rem 1rem; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+}
+.micro-pill .mv {
+  font-family: 'Fraunces', serif; font-size: 1.4rem; font-weight: 800; color: var(--green-600);
+}
+.micro-pill .mn {
+  font-size: 0.65rem; font-weight: 600; color: var(--text-muted);
+  text-transform: uppercase; letter-spacing: 1px; margin-top: 0.2rem;
+}
+
+/* === AGRO DATA === */
+.agro-section { background: var(--green-900); padding: 4rem 0; overflow: hidden; }
+.agro-inner { padding: 0 1.25rem; max-width: 1200px; margin: 0 auto; }
+.agro-section .section-label { color: var(--gold-400); }
+.agro-section .section-label::before { background: var(--gold-400); }
+.agro-section .section-title { color: white; }
+.agro-section .section-desc { color: rgba(255,255,255,0.5); }
+.agro-cards {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.8rem; margin-top: 2rem;
+}
+.agro-card {
+  background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08);
+  border-radius: var(--radius-md); padding: 1.5rem 1rem; text-align: center;
+}
+.agro-num {
+  font-family: 'Fraunces', serif; font-size: 2rem; font-weight: 900;
+  color: var(--gold-400); line-height: 1;
+}
+.agro-label { font-size: 0.75rem; font-weight: 600; color: rgba(255,255,255,0.7); margin-top: 0.4rem; }
+.agro-ref { font-size: 0.65rem; color: rgba(255,255,255,0.35); margin-top: 0.2rem; }
+.agro-tag {
+  display: inline-block; background: rgba(76,175,80,0.15); color: var(--green-300);
+  padding: 0.15rem 0.6rem; border-radius: 50px; font-size: 0.6rem;
+  font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin-top: 0.5rem;
+}
+
+/* === ORGANIC BARS === */
+.organic-list { margin-top: 2rem; display: flex; flex-direction: column; gap: 1rem; }
+.organic-row {
+  background: var(--surface); border-radius: var(--radius-sm);
+  padding: 1.2rem 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+.organic-row-top {
+  display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.6rem;
+}
+.organic-row-name { font-size: 0.88rem; font-weight: 600; color: var(--text); }
+.organic-row-val {
+  font-family: 'Fraunces', serif; font-size: 1.2rem; font-weight: 800; color: var(--green-700);
+}
+.bar-bg { height: 8px; background: var(--bg-alt); border-radius: 4px; overflow: hidden; }
+.bar-fg {
+  height: 100%; border-radius: 4px;
+  background: linear-gradient(90deg, var(--green-600), var(--green-400));
+  transition: width 1s ease-out;
+}
+
+/* === BENEFITS === */
+.benefits-grid {
+  display: grid; grid-template-columns: 1fr; gap: 1rem; margin-top: 2rem;
+}
+.benefit-item {
+  background: var(--surface); border-radius: var(--radius-md);
+  padding: 1.8rem 1.5rem; box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  transition: transform 0.2s;
+}
+.benefit-item:hover { transform: translateY(-2px); box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
+.benefit-emoji {
+  width: 48px; height: 48px; background: var(--green-100); border-radius: 14px;
+  display: flex; align-items: center; justify-content: center; font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+.benefit-item h3 {
+  font-family: 'Fraunces', serif; font-size: 1.15rem; font-weight: 700;
+  color: var(--green-900); margin-bottom: 0.5rem;
+}
+.benefit-item p { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; }
+
+/* === CTA === */
+.cta-section {
+  background: linear-gradient(170deg, var(--green-800), var(--green-900) 60%);
+  padding: 4rem 1.25rem; text-align: center; position: relative; overflow: hidden;
+}
+.cta-section::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse 80% 60% at 50% 100%, rgba(201,168,76,0.08) 0%, transparent 60%);
+}
+.cta-inner { position: relative; z-index: 2; max-width: 500px; margin: 0 auto; }
+.cta-icon {
+  width: 72px; height: 72px; margin: 0 auto 1.5rem;
+  border: 2px solid var(--gold-400); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+}
+.cta-icon svg { width: 32px; height: 32px; fill: var(--gold-400); }
+.cta-section h2 {
+  font-family: 'Fraunces', serif; font-size: clamp(1.8rem, 7vw, 2.8rem);
+  font-weight: 900; color: white; line-height: 1.1; margin-bottom: 1rem;
+}
+.cta-section h2 span { color: var(--gold-400); }
+.cta-section .cta-desc {
+  font-size: 0.95rem; color: rgba(255,255,255,0.55); line-height: 1.6; margin-bottom: 1.5rem;
+}
+.cta-slogan {
+  font-family: 'Fraunces', serif; font-size: 1.3rem; font-style: italic;
+  color: var(--gold-300); font-weight: 600; margin-bottom: 2rem;
+}
+.cta-btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: var(--gold-400); color: var(--green-900);
+  padding: 1rem 2.2rem; border-radius: 50px; font-size: 0.9rem;
+  font-weight: 700; text-decoration: none; letter-spacing: 0.5px;
+  box-shadow: 0 4px 24px rgba(201,168,76,0.25); transition: transform 0.2s, background 0.2s;
+}
+.cta-btn:hover { background: var(--gold-300); }
+.cta-btn:active { transform: scale(0.96); }
+.cta-footer {
+  margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.08);
+}
+.cta-footer p {
+  font-size: 0.72rem; color: rgba(255,255,255,0.3); margin-bottom: 0.3rem; line-height: 1.5;
+}
+
+/* === ANIMATIONS === */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes scrollBounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); opacity: 1; }
+  100% { transform: translateX(-50%) translateY(14px); opacity: 0; }
+}
+.reveal {
+  opacity: 0; transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* === DESKTOP (768+) === */
+@media (min-width: 768px) {
+  .hero { padding: 0 3rem 4rem; }
+  .hero-sub { font-size: 1.15rem; max-width: 440px; }
+  .hero-scroll { display: block; }
+  .hero-stats { gap: 2.5rem; }
+  .hero-stat .val { font-size: 2.2rem; }
+  .section { padding: 5rem 2rem; }
+  .founders-section { padding: 5rem 2rem; }
+  .founders-grid { grid-template-columns: repeat(2, 1fr); }
+  .founder-body { padding: 2rem; }
+  .partnership-card { padding: 3rem 2.5rem; }
+  .partnership-card h3 { font-size: 2rem; }
+  .npk-inner, .agro-inner { padding: 0 2rem; }
+  .npk-section, .agro-section { padding: 5rem 0; }
+  .npk-grid { grid-template-columns: repeat(3, 1fr); }
+  .micro-scroll { grid-template-columns: repeat(4, 1fr); }
+  .benefits-grid { grid-template-columns: repeat(2, 1fr); }
+  .agro-cards { grid-template-columns: repeat(4, 1fr); }
+  .organic-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+  .cta-section { padding: 6rem 2rem; }
+}
+
+/* === LARGE DESKTOP (1024+) === */
+@media (min-width: 1024px) {
+  .hero { flex-direction: row; align-items: flex-end; padding: 0 4rem 5rem; }
+  .hero-content { max-width: 650px; }
+  .benefits-grid { grid-template-columns: repeat(3, 1fr); }
+  .benefit-item { padding: 2rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-brand">
+      <img src="https://d2xsxph8kpxj0f.cloudfront.net/310419663028866876/AKTP36hDLtj68RJbioNRh5/logo-clean_a24ef810.png" alt="Logo Fertilizante Santa Izabel" class="nav-logo">
+      <div class="nav-name">Santa Izabel<small>Fertilizante Orgânico</small></div>
+    </a>
+    <a href="https://wa.me/5575999262828?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20do%20Fertilizante%20Santa%20Izabel." target="_blank" class="nav-cta">Orçamento</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="hero-chip">&#x1F414; Adubo orgânico de cama de aviário</div>
+    <h1>Fertilizante<em>Santa Izabel</em></h1>
+    <p class="hero-sub">Solo mais fértil, plantas mais fortes, maior produtividade. 100% orgânico, com laudo comprovado.</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="val">NPK</div><div class="lbl">Completo</div></div>
+      <div class="hero-stat"><div class="val">10:1</div><div class="lbl">Relação C/N</div></div>
+      <div class="hero-stat"><div class="val">13,6%</div><div class="lbl">Carbono Org.</div></div>
+    </div>
+    <div class="hero-actions">
+      <a href="https://wa.me/5575999262828?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20do%20Fertilizante%20Santa%20Izabel." target="_blank" class="btn-primary">Solicitar Orçamento &#8594;</a>
+      <a href="#produto" class="btn-outline">Conhecer produto &#8595;</a>
+    </div>
+  </div>
+  <div class="hero-scroll"></div>
+</section>
+
+<!-- FUNDADORES — PAI E FILHO -->
+<section class="founders-section" id="quem-somos">
+  <div class="founders-header reveal">
+    <div class="section-label">Quem Somos</div>
+    <h2 class="section-title" style="text-align:center">Tradição e inovação: a força de pai e filho</h2>
+    <p class="section-desc" style="max-width:600px;margin:0 auto;text-align:center">O Fertilizante Santa Izabel nasceu da união entre a experiência de décadas na terra e o conhecimento técnico-científico. Uma parceria familiar que transforma a agricultura brasileira.</p>
+  </div>
+
+  <div class="founders-grid">
+    <!-- Edinaldo Freire -->
+    <div class="founder-card reveal">
+      <img src="https://d2xsxph8kpxj0f.cloudfront.net/310419663028866876/AKTP36hDLtj68RJbioNRh5/edinaldo-freire_d533a4b1.png" alt="Edinaldo Freire — Fundador" class="founder-img">
+      <div class="founder-body">
+        <h3 class="founder-name">Edinaldo Freire</h3>
+        <div class="founder-role">Fundador &bull; Empreendedor Agrícola</div>
+        <p class="founder-desc">Empreendedor nato com visão estratégica dentro e fora do campo, Edinaldo Freire acumula mais de 20 anos de trajetória dedicada à busca por resultados de excelência na agricultura. Sua capacidade de transformar desafios em oportunidades, aliada a uma vivência profunda no manejo sustentável do solo, fez dele uma referência em empreendedorismo agrícola. É essa mentalidade inovadora e orientada a resultados que deu origem ao Fertilizante Santa Izabel.</p>
+        <div class="founder-quote">"Solo vivo é solo produtivo. Cada grão do nosso fertilizante carrega a sabedoria de décadas de trabalho na terra."</div>
+      </div>
+    </div>
+
+    <!-- Jailson Melo -->
+    <div class="founder-card reveal">
+      <img src="https://d2xsxph8kpxj0f.cloudfront.net/310419663028866876/AKTP36hDLtj68RJbioNRh5/jailson-melo_7168afd4.png" alt="Jailson Melo — Agrônomo" class="founder-img">
+      <div class="founder-body">
+        <h3 class="founder-name">Jailson Melo</h3>
+        <div class="founder-role">Agrônomo &bull; Gestão &amp; Tecnologia</div>
+        <p class="founder-desc">Engenheiro agrônomo formado pela Universidade Federal da Bahia (UFBA), Jailson Melo traz o olhar técnico e a visão estratégica para o negócio. Especialista em gestão de campo e em tecnologias voltadas à melhoria de produtividade, ele traduz ciência em resultados concretos na lavoura.</p>
+        <div class="founder-quote">"Unir a experiência do campo ao rigor da ciência é o que nos permite entregar um produto de excelência."</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Parceria -->
+  <div class="partnership-card reveal">
+    <div class="partnership-badge">&#x1F468;&#x200D;&#x1F466; Parceria Familiar</div>
+    <h3>A união que faz a diferença</h3>
+    <p>A parceria entre pai e filho é o diferencial do Fertilizante Santa Izabel. Edinaldo traz mais de duas décadas de experiência prática no manejo do solo, enquanto Jailson agrega o conhecimento técnico-científico adquirido na UFBA. Juntos, eles combinam tradição e inovação para oferecer um adubo orgânico completo, com qualidade comprovada em laboratório e eficácia testada no campo.</p>
+    <div class="partnership-stats">
+      <div class="partnership-stat"><div class="val">20+</div><div class="lbl">Anos de experiência</div></div>
+      <div class="partnership-stat"><div class="val">UFBA</div><div class="lbl">Formação técnica</div></div>
+      <div class="partnership-stat"><div class="val">100%</div><div class="lbl">Orgânico</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPOSIÇÃO NPK -->
+<section class="npk-section" id="produto">
+  <div class="npk-inner">
+    <div class="section-label reveal">Composição Comprovada</div>
+    <h2 class="section-title reveal">Potência nutricional em cada grão</h2>
+    <p class="section-desc reveal">Análise laboratorial Laborsolo — credenciado pelo MAPA. Cód. 123157/831297.</p>
+
+    <div class="npk-grid reveal">
+      <div class="npk-card">
+        <div class="npk-value-wrap"><span class="npk-big">1,33</span><span class="npk-pct">%</span></div>
+        <div class="npk-info"><h3>Nitrogênio Total</h3><span class="formula">N</span></div>
+      </div>
+      <div class="npk-card">
+        <div class="npk-value-wrap"><span class="npk-big">2,21</span><span class="npk-pct">%</span></div>
+        <div class="npk-info"><h3>Fósforo Total</h3><span class="formula">P₂O₅</span></div>
+      </div>
+      <div class="npk-card">
+        <div class="npk-value-wrap"><span class="npk-big">2,40</span><span class="npk-pct">%</span></div>
+        <div class="npk-info"><h3>Potássio Solúvel</h3><span class="formula">K₂O</span></div>
+      </div>
+    </div>
+
+    <!-- Micronutrientes -->
+    <div class="micro-scroll reveal">
+      <div class="micro-pill"><div class="mv">8,10%</div><div class="mn">Cálcio</div></div>
+      <div class="micro-pill"><div class="mv">0,70%</div><div class="mn">Magnésio</div></div>
+      <div class="micro-pill"><div class="mv">5.524</div><div class="mn">Ferro mg/kg</div></div>
+      <div class="micro-pill"><div class="mv">238,9</div><div class="mn">Manganês mg/kg</div></div>
+      <div class="micro-pill"><div class="mv">159,2</div><div class="mn">Zinco mg/kg</div></div>
+      <div class="micro-pill"><div class="mv">51,63</div><div class="mn">Cobre mg/kg</div></div>
+      <div class="micro-pill"><div class="mv">0,34%</div><div class="mn">Enxofre</div></div>
+      <div class="micro-pill"><div class="mv">0,60</div><div class="mn">Molibdênio mg/kg</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- INDICADORES TÉCNICOS -->
+<section class="agro-section">
+  <div class="agro-inner">
+    <div class="section-label reveal">Indicadores Técnicos</div>
+    <h2 class="section-title reveal">Relações agronômicas dentro do ideal</h2>
+    <p class="section-desc reveal">Todos os parâmetros dentro ou acima das referências técnicas estabelecidas.</p>
+
+    <div class="agro-cards reveal">
+      <div class="agro-card">
+        <div class="agro-num">10,2</div>
+        <div class="agro-label">Relação C/N</div>
+        <div class="agro-ref">Ref.: ≤ 18</div>
+        <div class="agro-tag">✓ Ideal</div>
+      </div>
+      <div class="agro-card">
+        <div class="agro-num">14,05</div>
+        <div class="agro-label">Relação C/P</div>
+        <div class="agro-ref">Ref.: &lt; 200</div>
+        <div class="agro-tag">✓ Excelente</div>
+      </div>
+      <div class="agro-card">
+        <div class="agro-num">13,56</div>
+        <div class="agro-label">Carbono Org.</div>
+        <div class="agro-ref">Alto teor</div>
+        <div class="agro-tag">✓ Superior</div>
+      </div>
+      <div class="agro-card">
+        <div class="agro-num">8,04</div>
+        <div class="agro-label">Ext. Húmico</div>
+        <div class="agro-ref">AF + AH</div>
+        <div class="agro-tag">✓ Rico</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MATÉRIA ORGÂNICA -->
+<section class="section">
+  <div class="section-label reveal">Matéria Orgânica</div>
+  <h2 class="section-title reveal">Substâncias orgânicas de alta qualidade</h2>
+
+  <div class="organic-list reveal">
+    <div class="organic-row">
+      <div class="organic-row-top">
+        <span class="organic-row-name">Carbono Orgânico</span>
+        <span class="organic-row-val">13,56%</span>
+      </div>
+      <div class="bar-bg"><div class="bar-fg" data-width="85"></div></div>
+    </div>
+    <div class="organic-row">
+      <div class="organic-row-top">
+        <span class="organic-row-name">Extrato Húmico Total</span>
+        <span class="organic-row-val">8,04%</span>
+      </div>
+      <div class="bar-bg"><div class="bar-fg" data-width="55"></div></div>
+    </div>
+    <div class="organic-row">
+      <div class="organic-row-top">
+        <span class="organic-row-name">Ácidos Fúlvicos (AF)</span>
+        <span class="organic-row-val">4,90%</span>
+      </div>
+      <div class="bar-bg"><div class="bar-fg" data-width="35"></div></div>
+    </div>
+    <div class="organic-row">
+      <div class="organic-row-top">
+        <span class="organic-row-name">Ácidos Húmicos (AH)</span>
+        <span class="organic-row-val">3,14%</span>
+      </div>
+      <div class="bar-bg"><div class="bar-fg" data-width="22"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFÍCIOS -->
+<section class="section" style="background:var(--bg-alt);max-width:100%;padding-left:0;padding-right:0;">
+  <div style="max-width:1200px;margin:0 auto;padding:0 1.25rem;">
+    <div class="section-label reveal">Diferenciais</div>
+    <h2 class="section-title reveal">Por que escolher o Santa Izabel?</h2>
+    <p class="section-desc reveal">Resultados comprovados que transformam sua lavoura desde o primeiro uso.</p>
+
+    <div class="benefits-grid reveal">
+      <div class="benefit-item">
+        <div class="benefit-emoji">🌱</div>
+        <h3>Solo Mais Fértil</h3>
+        <p>Aumenta a matéria orgânica e melhora a estrutura do solo para melhor retenção de água e nutrientes.</p>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-emoji">💪</div>
+        <h3>Plantas Mais Fortes</h3>
+        <p>Fornece nutrientes essenciais e estimula o desenvolvimento radicular profundo e saudável.</p>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-emoji">📈</div>
+        <h3>Maior Produtividade</h3>
+        <p>Resultados comprovados em lavouras com aumento significativo na produção e qualidade.</p>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-emoji">🌍</div>
+        <h3>100% Orgânico</h3>
+        <p>Certificado e sustentável, sem químicos sintéticos. Seguro para o meio ambiente e para o consumidor.</p>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-emoji">🔬</div>
+        <h3>Laudo Comprovado</h3>
+        <p>Análise laboratorial completa pelo Laborsolo, credenciado pelo MAPA, garantindo composição nutricional.</p>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-emoji">⚡</div>
+        <h3>Liberação Gradual</h3>
+        <p>Nutrientes liberados de forma progressiva, proporcionando efeito duradouro e constante na lavoura.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="cta-inner reveal">
+    <div class="cta-icon">
+      <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+    </div>
+    <h2>Transforme seu <span>solo</span></h2>
+    <p class="cta-desc">Entre em contato agora e receba uma consultoria gratuita sobre como o Fertilizante Santa Izabel pode aumentar sua produtividade.</p>
+    <div class="cta-slogan">"Da terra, para a terra — com ciência e tradição."</div>
+    <a href="https://wa.me/5575999262828?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20do%20Fertilizante%20Santa%20Izabel." target="_blank" class="cta-btn">Solicitar Orçamento &#8594;</a>
+    <div class="cta-footer">
+      <p>Fertilizante Santa Izabel — Adubo orgânico de cama de aviário</p>
+      <p>Edinaldo Freire &amp; Jailson Melo • Agricultura Orgânica Certificada</p>
+      <p>© 2026 Todos os direitos reservados.</p>
+    </div>
+  </div>
+</section>
+
+<script>
+// Nav scroll effect
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 50);
+});
+
+// Intersection Observer for reveal animations
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.15 });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Animate progress bars when visible
+const barObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const bars = entry.target.querySelectorAll('.bar-fg');
+      bars.forEach(bar => {
+        bar.style.width = bar.dataset.width + '%';
+      });
+    }
+  });
+}, { threshold: 0.3 });
+
+document.querySelectorAll('.organic-list').forEach(el => barObserver.observe(el));
+</script>
+</body>
+</html>
